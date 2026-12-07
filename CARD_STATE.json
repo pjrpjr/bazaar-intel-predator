@@ -10,6 +10,10 @@
   "repos": {
     "public_mit": "https://github.com/pjrpjr/bazaar-intel-predator",
     "release_tag": "v1.0.0",
+    "oci_image": "ghcr.io/pjrpjr/bazaar-intel-predator:1.0.0",
+    "mcp_registry": "https://registry.modelcontextprotocol.io/v0/servers?search=bazaar-intel-predator",
+    "glama_listing": "https://glama.ai/mcp/servers/pjrpjr/bazaar-intel-predator",
+    "glama_release": "0.1.0",
     "portal_url": "https://pjrpjr.github.io/bazaar-intel-predator/",
     "causal_bazaar_cards": "https://github.com/pjrpjr/causal-bazaar-cards",
     "causal_bazaar_cards_commit": "684c8ea"
@@ -56,6 +60,9 @@
     "https://pjrpjr.github.io/bazaar-intel-predator/",
     "https://github.com/pjrpjr/causal-bazaar-cards/commit/684c8ea",
     "https://github.com/punkpeye/awesome-mcp-servers/pull/22110",
+    "https://registry.modelcontextprotocol.io/v0/servers?search=bazaar-intel-predator",
+    "https://glama.ai/mcp/servers/pjrpjr/bazaar-intel-predator",
+    "https://glama.ai/mcp/servers/pjrpjr/bazaar-intel-predator/schema",
     "https://poach.fastmesh.dev/proof/datadog",
     "https://poach.fastmesh.dev/proof/treg",
     "https://poach.fastmesh.dev/proof/clay",
