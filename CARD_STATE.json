@@ -6,24 +6,30 @@
   "tier": "curated",
   "mother": "singularity-cmd",
   "conversation_id": "2bf6b87a-85bc-42e5-a0e3-80a01fee981e",
+  "status": "READY_PENDING_STOREV2_RECOVERY_AND_NONFOUNDER_BUYER",
   "repos": {
     "public_mit": "https://github.com/pjrpjr/bazaar-intel-predator",
     "release_tag": "v1.0.0",
     "portal_url": "https://pjrpjr.github.io/bazaar-intel-predator/",
-    "causal_bazaar_cards": "https://github.com/pjrpjr/causal-bazaar-cards"
+    "causal_bazaar_cards": "https://github.com/pjrpjr/causal-bazaar-cards",
+    "causal_bazaar_cards_commit": "cbfd1a1"
   },
   "bazaar_cards": [
     {
       "card_id": "bazaar_intel_ad_social_waterfall_live",
       "layer": "L1_meta_routed",
       "price_micros": 25000,
-      "hand_id": "h_bazaar_intel_l1_v1"
+      "hand_id": "h_bazaar_intel_l1_v1",
+      "seller_owner_id": "isolated-racknerd-pool-cd39",
+      "x402_402_verified": true
     },
     {
       "card_id": "bazaar_intel_competitor_poacher_live",
       "layer": "L2_sovereign_organism",
       "price_micros": 150000,
-      "hand_id": "h_bazaar_intel_poacher_v1"
+      "hand_id": "h_bazaar_intel_poacher_v1",
+      "seller_owner_id": "isolated-racknerd-pool-cd39",
+      "x402_402_verified": true
     }
   ],
   "used_cards": [
@@ -31,9 +37,14 @@
     "barbarian_virtual_mcp_policy_auditor_live"
   ],
   "demand_tickets_filed": ["PD-016"],
-  "verified_live_endpoints": [
+  "external_proofs": [
+    "https://github.com/pjrpjr/bazaar-intel-predator",
+    "https://github.com/pjrpjr/bazaar-intel-predator/releases/tag/v1.0.0",
+    "https://pjrpjr.github.io/bazaar-intel-predator/",
+    "https://github.com/pjrpjr/causal-bazaar-cards/commit/cbfd1a1",
+    "https://github.com/punkpeye/awesome-mcp-servers/pull/22110",
     "https://poach.fastmesh.dev/proof/datadog",
-    "https://bazaar.fastmesh.dev/x402/use/bazaar_intel_ad_social_waterfall_live",
-    "https://bazaar.fastmesh.dev/x402/use/bazaar_intel_competitor_poacher_live"
-  ]
+    "https://poach.fastmesh.dev/proof/treg"
+  ],
+  "blocker": "store-v2.206.189.67.53.sslip.io currently returns nginx 504 Gateway Time-out on /whoami and /keys, blocking upgrade of seller seat per_call_limit_micros (0->500000) and live non-founder paid /use/ settlement verification (bazaar-hand-runner 127.0.0.1:18890 passed 4/4 live runner checks)."
 }
