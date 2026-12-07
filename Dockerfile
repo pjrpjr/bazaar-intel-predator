@@ -8,4 +8,4 @@ RUN pip install --no-cache-dir --no-build-isolation .
 
 EXPOSE 9088
 ENTRYPOINT ["bazaar-intel"]
-CMD ["mcp-http", "--host", "0.0.0.0", "--port", "9088"]
+CMD ["mcp-stdio"]
