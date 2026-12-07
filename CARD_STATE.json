@@ -1,0 +1,39 @@
+{
+  "card_id": "bazaar-social-ads-intel-predator",
+  "title": "bazaar.intel Competitor Ad Library & Social Pain Poacher",
+  "scale": "organ",
+  "layer": "L2_sovereign_organism",
+  "tier": "curated",
+  "mother": "singularity-cmd",
+  "conversation_id": "2bf6b87a-85bc-42e5-a0e3-80a01fee981e",
+  "repos": {
+    "public_mit": "https://github.com/pjrpjr/bazaar-intel-predator",
+    "release_tag": "v1.0.0",
+    "portal_url": "https://pjrpjr.github.io/bazaar-intel-predator/",
+    "causal_bazaar_cards": "https://github.com/pjrpjr/causal-bazaar-cards"
+  },
+  "bazaar_cards": [
+    {
+      "card_id": "bazaar_intel_ad_social_waterfall_live",
+      "layer": "L1_meta_routed",
+      "price_micros": 25000,
+      "hand_id": "h_bazaar_intel_l1_v1"
+    },
+    {
+      "card_id": "bazaar_intel_competitor_poacher_live",
+      "layer": "L2_sovereign_organism",
+      "price_micros": 150000,
+      "hand_id": "h_bazaar_intel_poacher_v1"
+    }
+  ],
+  "used_cards": [
+    "us_zero_ram_web_markdown_fetch_live",
+    "barbarian_virtual_mcp_policy_auditor_live"
+  ],
+  "demand_tickets_filed": ["PD-016"],
+  "verified_live_endpoints": [
+    "https://poach.fastmesh.dev/proof/datadog",
+    "https://bazaar.fastmesh.dev/x402/use/bazaar_intel_ad_social_waterfall_live",
+    "https://bazaar.fastmesh.dev/x402/use/bazaar_intel_competitor_poacher_live"
+  ]
+}
