@@ -1,5 +1,7 @@
 FROM python:3.12-slim
 
+LABEL io.modelcontextprotocol.server.name="io.github.pjrpjr/bazaar-intel-predator"
+
 WORKDIR /app
 COPY pyproject.toml README.md LICENSE ./
 COPY src ./src

@@ -11,9 +11,8 @@
   "websiteUrl": "https://pjrpjr.github.io/bazaar-intel-predator/",
   "packages": [
     {
-      "registryType": "pypi",
-      "identifier": "bazaar-intel-predator",
-      "version": "1.0.0",
+      "registryType": "oci",
+      "identifier": "ghcr.io/pjrpjr/bazaar-intel-predator:1.0.0",
       "transport": {
         "type": "stdio"
       }
