@@ -3,7 +3,7 @@
   "name": "io.github.pjrpjr/bazaar-intel-predator",
   "title": "bazaar.intel Competitor Ad Library & Social Pain Poacher",
   "description": "Competitor Ad-Library & social pain MCP: L1 waterfall, ArchiveCache, 3-yr TCO & counter CSVs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/pjrpjr/bazaar-intel-predator",
     "source": "github"
@@ -12,10 +12,24 @@
   "packages": [
     {
       "registryType": "oci",
-      "identifier": "ghcr.io/pjrpjr/bazaar-intel-predator:1.0.0",
+      "identifier": "ghcr.io/pjrpjr/bazaar-intel-predator:1.0.1",
       "transport": {
         "type": "stdio"
       }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bazaar.fastmesh.dev/x402/cards/bazaar_intel_competitor_poacher_live/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://bazaar.fastmesh.dev/x402/cards/bazaar_intel_ad_social_waterfall_live/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://bazaar.fastmesh.dev/x402/cards/cash_mouth_pain_poach_converter/mcp"
     }
   ]
 }
