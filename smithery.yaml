@@ -1,0 +1,13 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      BYOK_APIFY_TOKEN:
+        type: string
+        description: Optional Apify API token for 0% markup Meta/TikTok/Google Ad Library queries.
+  commandFunction: |-
+    () => ({
+      command: "bazaar-intel",
+      args: ["mcp-stdio"]
+    })

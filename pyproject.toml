@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bazaar-intel-predator"
+version = "1.0.0"
+description = "Dual-layer Ad Library & Social Pain Poacher + Zero-Dependency MCP Server (10x/100x treg with ArchiveCache 100%/10% and anti-fake-200 billing)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Bazaar Intel Contributors" }]
+keywords = ["mcp", "ad-library", "competitive-intelligence", "social-listening", "tco", "x402", "causal-bazaar"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+bazaar-intel = "bazaar_intel.cli:main"
+
+[project.urls]
+Homepage = "https://pjrpjr.github.io/bazaar-intel-predator/"
+Repository = "https://github.com/pjrpjr/bazaar-intel-predator"
+Documentation = "https://github.com/pjrpjr/bazaar-intel-predator/blob/main/SKILL.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]

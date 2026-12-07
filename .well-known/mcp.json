@@ -1,0 +1,16 @@
+{
+  "name": "bazaar-intel-predator",
+  "version": "1.0.0",
+  "protocolVersion": "2024-11-05",
+  "description": "Zero-dependency Competitor Ad Library & Social Pain Poacher MCP Server.",
+  "repository": "https://github.com/pjrpjr/bazaar-intel-predator",
+  "homepage": "https://pjrpjr.github.io/bazaar-intel-predator/",
+  "transport": ["stdio", "streamable-http"],
+  "tools": [
+    "intel_waterfall_scan",
+    "poach_competitor_dossier",
+    "preflight_ad_copy",
+    "list_intel_targets",
+    "archive_cache_stats"
+  ]
+}

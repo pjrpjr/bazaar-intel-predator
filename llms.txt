@@ -1,0 +1,15 @@
+# bazaar-intel-predator
+
+> Zero-dependency Python 3.10+ Ad Library & Social Pain Poacher (L1 Waterfall + L2 Conversion Blackbox + JSON-RPC 2.0 MCP Server + Base USDC x402 Causal Bazaar cards).
+
+## Capabilities
+- `intel_waterfall_scan` ($0.025 L1): HN Algolia + GitHub Issues + Bluesky + StackExchange + Reddit/ArcticShift + landing ad-pixel/pricing parser + optional BYOK Apify Ad Library scraper + SQLite WAL ArchiveCache (100% first tenant / 10% repeat tenant) + $0 void on fake-200 blocks.
+- `poach_competitor_dossier` ($0.150 L2): Funnel teardown, 3-year TCO collapse + Idiot Index, deterministic ad policy preflight, Meta Ads & Google RSA CSV export, 30s TikTok SRT, live /proof/<slug> hub bridge on https://poach.fastmesh.dev, and zero-spam opt-in bazaar.people handoff.
+- `preflight_ad_copy`: Meta & Google ad policy linter + deterministic rewriter.
+- `list_intel_targets`: 10 pre-seeded SaaS/API benchmarks (Datadog, Apollo, Clay, Ahrefs, Firecrawl, Vercel, Stripe, Auth0, Twilio, Treg).
+- `archive_cache_stats`: Live append-only SQLite WAL cache telemetry.
+
+## Endpoints & Registry
+- Docs & Live Showcase: https://pjrpjr.github.io/bazaar-intel-predator/
+- GitHub Source (MIT): https://github.com/pjrpjr/bazaar-intel-predator
+- Bazaar Card IDs: `bazaar_intel_ad_social_waterfall_live`, `bazaar_intel_competitor_poacher_live`
