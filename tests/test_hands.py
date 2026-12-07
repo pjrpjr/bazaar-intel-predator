@@ -38,6 +38,7 @@ class TestHypergraphHands(unittest.TestCase):
             self.assertTrue(out["ok"])
             self.assertEqual(out["card_id"], l1_hand.CARD_ID)
             self.assertEqual(out["hand_id"], l1_hand.HAND_ID)
+            self.assertEqual(out["paid_micros"], 25000)
             self.assertEqual(len(out["witness"]["merkle_leaf_sha256"]), 64)
             self.assertIn("L1 waterfall", out["did"])
 

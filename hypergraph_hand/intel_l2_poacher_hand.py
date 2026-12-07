@@ -55,6 +55,7 @@ def execute(
         sav = float(dossier.get("tco_collapse", {}).get("net_savings_3yr_usd") or 0.0)
         dossier["card_id"] = CARD_ID
         dossier["hand_id"] = HAND_ID
+        dossier["paid_micros"] = billed
         dossier["witness"] = witness
         dossier["spend_micros"] = cogs
         dossier["did"] = (
@@ -72,6 +73,7 @@ def execute(
             "error": str(exc),
             "pitfall_note": str(exc)[:220],
             "billed_micros": 0,
+            "paid_micros": 0,
             "spend_micros": 0,
         }
     finally:

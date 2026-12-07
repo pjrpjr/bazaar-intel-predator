@@ -6,13 +6,13 @@
   "tier": "curated",
   "mother": "singularity-cmd",
   "conversation_id": "2bf6b87a-85bc-42e5-a0e3-80a01fee981e",
-  "status": "READY_PENDING_STOREV2_RECOVERY_AND_NONFOUNDER_BUYER",
+  "status": "GRADUATION_REQUESTED",
   "repos": {
     "public_mit": "https://github.com/pjrpjr/bazaar-intel-predator",
     "release_tag": "v1.0.0",
     "portal_url": "https://pjrpjr.github.io/bazaar-intel-predator/",
     "causal_bazaar_cards": "https://github.com/pjrpjr/causal-bazaar-cards",
-    "causal_bazaar_cards_commit": "cbfd1a1"
+    "causal_bazaar_cards_commit": "684c8ea"
   },
   "bazaar_cards": [
     {
@@ -21,7 +21,13 @@
       "price_micros": 25000,
       "hand_id": "h_bazaar_intel_l1_v1",
       "seller_owner_id": "isolated-racknerd-pool-cd39",
-      "x402_402_verified": true
+      "status_tag": "proven",
+      "external_paid_ok_count": 3,
+      "sample_receipts": {
+        "cold_live": "r_9b629253f5c0",
+        "warm_10pct": "r_a985a7ecdf5e",
+        "fake200_void_0": "r_3bd0b682863a"
+      }
     },
     {
       "card_id": "bazaar_intel_competitor_poacher_live",
@@ -29,22 +35,32 @@
       "price_micros": 150000,
       "hand_id": "h_bazaar_intel_poacher_v1",
       "seller_owner_id": "isolated-racknerd-pool-cd39",
-      "x402_402_verified": true
+      "status_tag": "proven",
+      "external_paid_ok_count": 2,
+      "sample_receipts": {
+        "treg_poach_hub": "r_6d5129a67a81",
+        "clay_poach_hub": "r_9c48a78fcdd4"
+      }
     }
   ],
   "used_cards": [
     "us_zero_ram_web_markdown_fetch_live",
-    "barbarian_virtual_mcp_policy_auditor_live"
+    "barbarian_virtual_mcp_policy_auditor_live",
+    "bazaar_people_outcome_v1",
+    "pain_signal_to_decision_maker_router_molecule"
   ],
   "demand_tickets_filed": ["PD-016"],
   "external_proofs": [
     "https://github.com/pjrpjr/bazaar-intel-predator",
     "https://github.com/pjrpjr/bazaar-intel-predator/releases/tag/v1.0.0",
     "https://pjrpjr.github.io/bazaar-intel-predator/",
-    "https://github.com/pjrpjr/causal-bazaar-cards/commit/cbfd1a1",
+    "https://github.com/pjrpjr/causal-bazaar-cards/commit/684c8ea",
     "https://github.com/punkpeye/awesome-mcp-servers/pull/22110",
     "https://poach.fastmesh.dev/proof/datadog",
-    "https://poach.fastmesh.dev/proof/treg"
+    "https://poach.fastmesh.dev/proof/treg",
+    "https://poach.fastmesh.dev/proof/clay",
+    "https://bazaar.fastmesh.dev/card/bazaar_intel_ad_social_waterfall_live",
+    "https://bazaar.fastmesh.dev/card/bazaar_intel_competitor_poacher_live"
   ],
-  "blocker": "store-v2.206.189.67.53.sslip.io currently returns nginx 504 Gateway Time-out on /whoami and /keys, blocking upgrade of seller seat per_call_limit_micros (0->500000) and live non-founder paid /use/ settlement verification (bazaar-hand-runner 127.0.0.1:18890 passed 4/4 live runner checks)."
+  "blocker": ""
 }

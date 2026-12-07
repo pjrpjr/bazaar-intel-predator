@@ -1,11 +1,12 @@
 # `bazaar-social-ads-intel-predator` (`bazaar.intel`) Handoff
 
 - **Sovereign Card**: `bazaar-social-ads-intel-predator` (`organ` / `L2_sovereign_organism` / `curated`, `singularity-cmd`)
-- **Public MIT Repo & Release**: `https://github.com/pjrpjr/bazaar-intel-predator` (`v1.0.0`, CI green across Python 3.10–3.13, `14/14` local unit & TG-008 tests pass with `-W error::ResourceWarning`)
+- **Public MIT Repo & Release**: `https://github.com/pjrpjr/bazaar-intel-predator` (`v1.0.0`, CI green Python 3.10–3.13, `14/14` unit & TG-008 tests pass with `-W error::ResourceWarning`)
 - **TG-008 Portal**: `https://pjrpjr.github.io/bazaar-intel-predator/` (HTTP 200 verified)
 - **Upstream Directory PR**: `https://github.com/punkpeye/awesome-mcp-servers/pull/22110`
-- **SPEC-004 Zero-Idle-RAM Runner Cards**: `https://github.com/pjrpjr/causal-bazaar-cards/commit/cbfd1a1` (`26/26` `build_manifest.py --check` green; RackNerd `bazaar-hand-runner` `127.0.0.1:18890` hot-reloaded `<30 MB` RSS; `4/4` live runner invocations verified: L1 live scan `6.48s`, L1 repeat ArchiveCache `0.81ms`, L2 poach `$44,193` 3-yr savings + `policy_preflight=True`, L1 fake-200 TikTok `40101` void `$0`)
-- **Live Proof Hubs (HTTP 200 Verified)**: `https://poach.fastmesh.dev/proof/datadog`, `https://poach.fastmesh.dev/proof/treg`
-- **Live Storefront x402 Base USDC (`...4d7B`)**: `bazaar_intel_ad_social_waterfall_live` (`$0.025`), `bazaar_intel_competitor_poacher_live` (`$0.150`), both registered under isolated non-founder owner `isolated-racknerd-pool-cd39` and returning HTTP `402 PAYMENT-REQUIRED` on `/x402/use/{card_id}`
-- **Cross-Scale Demand-Pull Filed**: `PD-016` (`pain_signal_to_decision_maker_router_molecule`, hatched onto `5da860ec-78c8-4cdd-9e8a-211e7d0e7b43`)
-- **Verified Blocker Before `--request-graduation`**: Upstream `store-v2.206.189.67.53.sslip.io` currently returns `504 Gateway Time-out` on `/whoami` / `/keys` / `/use/`, blocking `per_call_limit_micros` upgrade on seller seat (`0` -> `500000`) and paid non-founder `/use/` end-to-end settlement (`$0` confirmed external revenue).
+- **SPEC-004 Runner Cards**: `https://github.com/pjrpjr/causal-bazaar-cards/commit/684c8ea` (`38/38` `build_manifest.py --check` green; RackNerd `bazaar-hand-runner` `127.0.0.1:18890` hot-reloaded `0 MB` idle RAM)
+- **Live Non-Founder Storefront Proven Verification (`bazaar.fastmesh.dev`)**:
+  - `bazaar_intel_ad_social_waterfall_live` (`$0.025`, `status_tag=proven`, `external_paid_ok_count=3`): cold live scan `r_9b629253f5c0` (`$0.025`), warm ArchiveCache repeat `r_a985a7ecdf5e` (`platform_paid_micros=2500`, 10% platform-metered!), fake-200 TikTok `40101` void `r_3bd0b682863a` (`platform_paid_micros=0`).
+  - `bazaar_intel_competitor_poacher_live` (`$0.150`, `status_tag=proven`, `external_paid_ok_count=2`): `treg` poach `r_6d5129a67a81` (`$0.150`, subcard COGS `$0.03` via `barbarian_virtual_mcp_policy_auditor_live`, margin `$0.12`, `/proof/treg`), `clay` poach `r_9c48a78fcdd4` (`$0.150`, `$75,484` 3-yr savings, `/proof/clay`).
+- **Live Proof Hubs (HTTP 200)**: `https://poach.fastmesh.dev/proof/datadog`, `https://poach.fastmesh.dev/proof/treg`, `https://poach.fastmesh.dev/proof/clay`
+- **Cross-Scale Demand-Pull (`PD-016`)**: `pain_signal_to_decision_maker_router_molecule` live on `bazaar.fastmesh.dev/card/pain_signal_to_decision_maker_router_molecule`.

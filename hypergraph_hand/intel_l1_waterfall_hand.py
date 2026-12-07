@@ -43,6 +43,7 @@ def execute(inputs: Dict[str, Any], *, allow_live: bool = True, cache_path: Path
         billed = int(res.get("billed_micros") or 0)
         res["card_id"] = CARD_ID
         res["hand_id"] = HAND_ID
+        res["paid_micros"] = billed
         res["witness"] = witness
         res["did"] = (
             f"L1 waterfall for {res.get('competitor', 'target')}: "
@@ -59,6 +60,7 @@ def execute(inputs: Dict[str, Any], *, allow_live: bool = True, cache_path: Path
             "error": str(exc),
             "pitfall_note": str(exc)[:220],
             "billed_micros": 0,
+            "paid_micros": 0,
             "list_price_micros": L1_PRICE_MICROS,
         }
     finally:
